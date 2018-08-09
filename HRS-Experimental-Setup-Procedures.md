@@ -2,11 +2,11 @@
 Updated July 2018
 
 1. Drain the sedimentation tank.
-   a. Close the valves that would allow backflow into the sedimentation tank’s effluent tube. Disconnect that tube.
-   b. Close the valve between the flocculator and sed tank.
-   c. Open the valve that drains the sed tank from the bottom.
-   d. Disconnect the tube attached to the floc weir and catch the draining fluid in a waste bucket or tub.
-   e. Reconnect the tube to the floc weir. Turn on the waste pump to drain the floc weir throughout the rest of the setup.
+   * Close the valves that would allow backflow into the sedimentation tank’s effluent tube. Disconnect that tube.
+   * Close the valve between the flocculator and sed tank.
+   * Open the valve that drains the sed tank from the bottom.
+   * Disconnect the tube attached to the floc weir and catch the draining fluid in a waste bucket or tub.
+   * Reconnect the tube to the floc weir. Turn on the waste pump to drain the floc weir throughout the rest of the setup.
      * The waste pump should be controlled by ProCoDA, so turning it on may require turning on ProCoDA and then manually disabling other pumps.
 
 <p align = center>
@@ -14,30 +14,30 @@ Updated July 2018
 </p>
 
 2. Clean the flocculator and sedimentation tank.
-   a. Close values leading to the flocculator.
-   b. Take the disconnected effluent tube (see step 1) and connect it to end of the flocculator.
-   c. Connect one end of a long cleaning tube to the system just before the **coagulant entry point**.
-   d. Connect the other end of the cleaning tube to the sink and turn on the faucet slowly. Make sure that the water is not rising more than a couple inches from the bottom of the sed tank. Continue for 30 seconds.
+   * Close values leading to the flocculator.
+   * Take the disconnected effluent tube (see step 1) and connect it to end of the flocculator.
+   * Connect one end of a long cleaning tube to the system just before the **coagulant entry point**.
+   * Connect the other end of the cleaning tube to the sink and turn on the faucet slowly. Make sure that the water is not rising more than a couple inches from the bottom of the sed tank. Continue for 30 seconds.
 
 <p align = center>
   <img src="https://raw.githubusercontent.com/AguaClara/high_rate_sedimentation/master/Images/Setup/CleanFloc.png" width = 500>
 </p>
 
 3. Clean out the flocculator in the reverse direction.
-   a. Just before the coagulant entry point, swap the cleaning tube for another tube long enough to reach a waste bucket or tub. This can be a new tube or, as shown in the diagram, the waste tube that drains the sedimentation tank.
-   b. Connect the cleaning tube to the end of the flocculator.
-   c. Turn on the sink faucet and gradually accelerate the water speed. This can reach a higher speed than in Step 2, though not high enough for the faucet to  start spraying water.
-   d. Turn off the faucet and redo all connections that were modified in Steps 1-3.
+   * Just before the coagulant entry point, swap the cleaning tube for another tube long enough to reach a waste bucket or tub. This can be a new tube or, as shown in the diagram, the waste tube that drains the sedimentation tank.
+   * Connect the cleaning tube to the end of the flocculator.
+   * Turn on the sink faucet and gradually accelerate the water speed. This can reach a higher speed than in Step 2, though not high enough for the faucet to  start spraying water.
+   * Turn off the faucet and redo all connections that were modified in Steps 1-3.
 
 <p align = center>
   <img src = "https://raw.githubusercontent.com/AguaClara/high_rate_sedimentation/master/Images/Setup/ReverseFloc.png" width = 500>
   </p>
 
 4. Clean out the pressure attenuator if there seems to be clay inside.
-   a. Close valves on either side of the pressure attenuator.
-   b. If there is water inside the pressure attenuator bottle, turn it upside down (so water does not spill out) and remove the tubes connected to the inlets and outlets.
-   c. Pour out the contents and rinse the bottle.
-   d. Add enough water to cover the inlet and outlet holes, screw the cap on, turn the bottle upside down again, and insert the tubes back into the inlets and outlets.
+   * Close valves on either side of the pressure attenuator.
+   * If there is water inside the pressure attenuator bottle, turn it upside down (so water does not spill out) and remove the tubes connected to the inlets and outlets.
+   * Pour out the contents and rinse the bottle.
+   * Add enough water to cover the inlet and outlet holes, screw the cap on, turn the bottle upside down again, and insert the tubes back into the inlets and outlets.
 
 <p align = center>
   <img src="https://raw.githubusercontent.com/AguaClara/high_rate_sedimentation/master/Images/Setup/PressureAtt.png" width = 500>
@@ -70,12 +70,7 @@ Updated July 2018
   <img src="https://raw.githubusercontent.com/AguaClara/high_rate_sedimentation/master/Images/Setup/Effluent0NTU.png" width = 500>
 </p>
 
-9. Clean out the influent and effluent turbidimeters.
-   a. Even without water running, shut and open the appropriate values to bypass the turbidimeter so that water doesn't leak into it while cleaning
-   b. Unlock and take out the black cylinder on top of the turbidimeter.
-   c. Unscrew the glass vial, empty and rinse it, then fill it with clean water. Tap water is sufficient.
-   d. Screw the vial back in, wipe the bottle and cylinder free from water droplets or fingerprints, and then lock the black cylinder back into the turbidimeter.
-   e. If you used the white screws on the outflow turbidimeter tubes to block water passage, remember to unscrew them.
+9. Clean out the influent and effluent turbidimeters. Refer to the [AguaClara Tutorial Wiki Page](https://github.com/AguaClara/aguaclara_tutorial/wiki/Cleaning-a-Turbidimeter) for more details on how to do this.
 
 <p align = center>
   <img src="https://raw.githubusercontent.com/AguaClara/high_rate_sedimentation/master/Images/Setup/Cleanturbidimeters.png" width = 500>
@@ -87,9 +82,13 @@ Updated July 2018
   <img src="https://raw.githubusercontent.com/AguaClara/high_rate_sedimentation/master/Images/Setup/Stabilizeinfluent.png" width = 500>
 </p>
 
-11. Turn the clay stirrer and ProCoDa on and stabilize influent turbidity to 100 NTU, which should take about 10-15 minutes.
+11. Turn on the clay stirrer, make sure that the ProCoDA state is ON, and then start the clay pump.
+    * Note: While on internal control mode (INT), the clay pump must be controlled manually. While on external control mode (EXT), it must be controlled programmatically.
+    * If ProCoDA should be, but is not controlling the clay pump, press the INT/EXT button on the pump to toggle its control mode to internal, start the pump, and then toggle back to external control mode.
 
-12. Redirect the flow back to the flocculator and main system. Turn on the coagulant pump to start the experiment.
+12. Allow stabilize influent turbidity to 100 NTU. With the appropriate clay stock concentration and PID constants, this will take several minutes.
+
+13. Redirect the flow back to the flocculator and main system. Turn on the coagulant pump to start the experiment.
 
 <p align = center>
   <img src="https://raw.githubusercontent.com/AguaClara/high_rate_sedimentation/master/Images/Setup/Runexperiment.png" width = 500>
