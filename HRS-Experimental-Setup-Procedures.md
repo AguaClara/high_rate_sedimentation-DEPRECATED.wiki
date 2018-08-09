@@ -1,6 +1,12 @@
 ## High Rate Sedimentation Experimental Setup Procedures
 Updated July 2018
 
+#### Original Configuration
+
+<p align=center>
+  <img src="https://raw.githubusercontent.com/AguaClara/high_rate_sedimentation/master/Images/Setup/Org%20Config.png" width=500>
+</p>
+
 1. Drain the sedimentation tank.
    * Close the valves that would allow backflow into the sedimentation tank’s effluent tube. Disconnect that tube.
    * Close the valve between the flocculator and sed tank.
